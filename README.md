@@ -1,10 +1,11 @@
 # C++ Module 09
 
-Exercises from the 42 C++ curriculum focused on the Standard Template Library and algorithm design under C++98 constraints.
+An outline of the 42 C++98 module on standard library containers and algorithms. This repository currently contains the exercise outline and editor settings. Exercise implementations and build files are pending.
 
-## Topics
-- Bitcoin Exchange: historical exchange-rate lookup
-- Reverse Polish Notation: stack-based expression evaluation
-- PmergeMe: sorting algorithms and container performance
+| Exercise | Topic |
+| --- | --- |
+| Bitcoin Exchange | Historical exchange-rate lookup |
+| Reverse Polish Notation | Stack-based expression evaluation |
+| PmergeMe | Sorting and comparing performance across containers |
 
-This repository contains coursework; consult the source for the current implementation status of each exercise.
+For runnable C++98 coursework, see [C++ Module 08](https://github.com/el-ouajid/CPP_08).
